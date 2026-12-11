@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.blooddonationapp">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.BloodDonationApp">
+        <activity
+            android:name=".HospitalProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".BloodStockAdapter"
+            android:exported="false" />
+        <activity
+            android:name=".BloodStockActivity"
+            android:exported="false" />
+        <activity
+            android:name=".FindDonorActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HospitalNotificationsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PatientProfileActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PatientRequestsActivity"
+            android:exported="false" /> <!-- REMOVED: AdminReportAdapter (NOT an activity) -->
+        <!-- REMOVED: MedicalReportAdapter (NOT an activity) -->
+        <!-- REMOVED: Duplicate AdminMedicalReportsActivity -->
+        <!-- ================= FILE PROVIDER ================= -->
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.provider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/file_path" />
+        </provider> <!-- ================= SPLASH / LAUNCHER ================= -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity> <!-- ================= LOGIN / ROLE ================= -->
+        <activity
+            android:name=".LoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HospitalLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HospitalSignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PatientLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PatientSignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DonorLoginActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DonorSignUpActivity"
+            android:exported="false" /> <!-- ================= DASHBOARDS ================= -->
+        <activity
+            android:name=".AdminDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DonorDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PatientDashboardActivity"
+            android:exported="false" />
+        <activity
+            android:name=".HospitalDashboardActivity"
+            android:exported="false" /> <!-- ================= ADMIN FEATURES ================= -->
+        <activity
+            android:name=".ManageHospitalsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewDonorsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ViewPatientsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DonationRequestsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".PendingApprovalActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AdminMedicalReportsActivity"
+            android:exported="false" /> <!-- ================= DONOR FEATURES ================= -->
+        <activity
+            android:name=".DonationHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MyRequestsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".RequestStatusActivity"
+            android:exported="false" />
+        <activity
+            android:name=".AvailableRequestsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".DonorDetailsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".InstructionsActivity"
+            android:exported="false" />
+        <activity
+            android:name=".MedicalReportsActivity"
+            android:exported="false" />
+    </application>
+
+</manifest>
