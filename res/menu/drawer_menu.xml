@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/nav_home"
+        android:title="🏠 Home" />
+
+    <item
+        android:id="@+id/nav_request_donation"
+        android:title="🩸 Request Donation" />
+
+    <item
+        android:id="@+id/nav_my_requests"
+        android:title="📩 My Requests" />
+
+    <item
+        android:id="@+id/nav_history"
+        android:title="📜 Donation History" />
+
+    <item
+        android:id="@+id/nav_reports"
+        android:title="📄 Medical Reports" />
+
+    <item
+        android:id="@+id/nav_profile"
+        android:title="👤 My Profile" />
+
+    <item
+        android:id="@+id/nav_logout"
+        android:title="🚪 Logout" />
+
+</menu>
+

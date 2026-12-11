@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:background="#E3F2FD">
+
+    <!-- Title -->
+    <TextView
+        android:id="@+id/tvAdminTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="👑 Admin Dashboard"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="16dp"/>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <LinearLayout
+            android:orientation="vertical"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnManageHospitals"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🏥 Manage Hospitals"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="8dp"
+                app:backgroundTint="#1976D2"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewDonors"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🩸 View Donors"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="8dp"
+                app:backgroundTint="#1976D2"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewPatients"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🤒 View Patients"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="8dp"
+                app:backgroundTint="#1976D2"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnViewDonationReports"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="📝 View Donation Reports"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="8dp"
+                app:backgroundTint="#1976D2"/>
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnLogout"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="🚪 Logout"
+                android:textColor="#FFFFFF"
+                android:layout_marginBottom="8dp"
+                app:backgroundTint="#0D47A1"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

@@ -1,0 +1,216 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="10dp"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <!-- Patient Name -->
+    <TextView
+        android:id="@+id/tvBrPatientName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Patient: John"
+        android:textColor="#0D47A1"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <!-- Blood + Age Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:orientation="horizontal">
+
+        <TextView
+            android:id="@+id/tvBrBloodGroup"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Blood: O+"
+            android:textColor="#D32F2F"
+            android:textSize="15sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/tvBrAge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Age: 25"
+            android:textSize="14sp" />
+    </LinearLayout>
+
+    <!-- Units -->
+    <TextView
+        android:id="@+id/tvBrUnits"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Units: 2"
+        android:textSize="14sp" />
+
+    <!-- Hospital -->
+    <TextView
+        android:id="@+id/tvBrHospital"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Hospital: City Hospital"
+        android:textSize="14sp" />
+
+    <!-- Contact -->
+    <TextView
+        android:id="@+id/tvBrContact"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Contact: 9876543210"
+        android:textSize="14sp" />
+
+    <!-- Address -->
+    <TextView
+        android:id="@+id/tvBrAddress"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Address: 123 Main St"
+        android:textColor="#666666"
+        android:textSize="13sp" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="8dp"
+        android:background="#BBDEFB" />
+
+    <!-- Reason -->
+    <TextView
+        android:id="@+id/tvBrReason"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reason: Surgery needed"
+        android:textSize="14sp" />
+
+    <!-- Urgency -->
+    <TextView
+        android:id="@+id/tvBrUrgency"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Urgency: Critical"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <!-- Divider -->
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:layout_marginVertical="8dp"
+        android:background="#BBDEFB" />
+
+    <!-- Status -->
+    <TextView
+        android:id="@+id/tvBrStatus"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Status: Pending"
+        android:textSize="14sp"
+        android:textStyle="bold" />
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/tvBrDate"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="4dp"
+        android:text="Date: 01 Jan 2025"
+        android:textColor="#999999"
+        android:textSize="12sp" />
+
+    <!-- ====== ACTION BUTTONS (Pending) ====== -->
+    <LinearLayout
+        android:id="@+id/llBrActions"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:orientation="vertical"
+        android:visibility="visible">
+
+        <!-- Row 1: Approve / Deny -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginBottom="6dp"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBrApprove"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:text="Approve"
+                android:textSize="12sp"
+                app:backgroundTint="#2E7D32"
+                app:cornerRadius="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnBrDeny"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:text="Deny"
+                android:textSize="12sp"
+                app:backgroundTint="#C62828"
+                app:cornerRadius="8dp" />
+        </LinearLayout>
+
+        <!-- Row 2: Give from Inventory / Find Donor -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal">
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnGiveFromInventory"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="4dp"
+                android:layout_weight="1"
+                android:text="Give from Stock"
+                android:textSize="11sp"
+                app:backgroundTint="#0D47A1"
+                app:cornerRadius="8dp" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnFindDonor"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="4dp"
+                android:layout_weight="1"
+                android:text="Find Donor"
+                android:textSize="11sp"
+                app:backgroundTint="#E65100"
+                app:cornerRadius="8dp" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- ====== FULFILLED STATUS (After action taken) ====== -->
+    <TextView
+        android:id="@+id/tvFulfilledBy"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text=""
+        android:textColor="#2E7D32"
+        android:textSize="13sp"
+        android:textStyle="bold"
+        android:visibility="gone" />
+
+</LinearLayout>
