@@ -8,7 +8,6 @@ An Android application that connects blood donors with people who urgently need 
 - Donor profile with blood group, and contact number
 - Search donors by blood group 
 - Post and view blood requests
-- Call a donor directly from the app
 - Donor availability status
 
 ## 🛠️ Tech Stack
